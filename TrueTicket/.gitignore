@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+typechain-types/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Generated contract configuration
+frontend/src/blockchain/contract.json
